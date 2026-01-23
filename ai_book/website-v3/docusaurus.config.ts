@@ -72,9 +72,9 @@ const config: Config = {
   // Chatbot Plugin Configuration
   plugins: [
     [
-      path.resolve(__dirname, '../../front-end-bot/docusaurus-plugin'),
+      path.resolve(__dirname, './plugins/chatbot-plugin'),
       {
-        apiBaseUrl: process.env.CHATBOT_API_URL || 'http://localhost:8001',
+        apiBaseUrl: process.env.CHATBOT_API_URL || '/api',
         enableUrdu: true,
         enableSafetyWarnings: true,
         customStyles: {

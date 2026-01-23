@@ -1,0 +1,186 @@
+.messageInput {
+  padding: 16px;
+  border-top: 1px solid var(--ifm-color-emphasis-200, #e0e0e0);
+  background-color: var(--ifm-background-color, #ffffff);
+}
+
+.inputWrapper {
+  display: flex;
+  align-items: flex-end;
+  gap: 8px;
+  padding: 8px 12px;
+  border: 2px solid var(--ifm-color-emphasis-300, #d0d0d0);
+  border-radius: 12px;
+  background-color: var(--ifm-background-surface-color, #f9f9f9);
+  transition: border-color 0.2s ease;
+}
+
+.inputWrapper.focused {
+  border-color: var(--ifm-color-primary, #0066cc);
+}
+
+.textarea {
+  flex: 1;
+  min-height: 24px;
+  max-height: 120px;
+  padding: 0;
+  border: none;
+  background: transparent;
+  font-family: inherit;
+  font-size: 0.95rem;
+  line-height: 1.5;
+  color: var(--ifm-font-color-base, #1c1e21);
+  resize: none;
+  outline: none;
+  overflow-y: auto;
+}
+
+.textarea::placeholder {
+  color: var(--ifm-color-emphasis-600, #666);
+  opacity: 0.7;
+}
+
+.textarea:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.sendButton {
+  flex-shrink: 0;
+  width: 36px;
+  height: 36px;
+  padding: 0;
+  border: none;
+  border-radius: 8px;
+  background-color: var(--ifm-color-emphasis-300, #d0d0d0);
+  color: var(--ifm-color-emphasis-600, #666);
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.2s ease;
+}
+
+.sendButton:hover:not(:disabled) {
+  background-color: var(--ifm-color-emphasis-400, #b0b0b0);
+}
+
+.sendButton.active {
+  background-color: var(--ifm-color-primary, #0066cc);
+  color: #ffffff;
+}
+
+.sendButton.active:hover {
+  background-color: var(--ifm-color-primary-dark, #0052a3);
+  transform: scale(1.05);
+}
+
+.sendButton:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.sendButton:focus {
+  outline: 2px solid var(--ifm-color-primary, #0066cc);
+  outline-offset: 2px;
+}
+
+.footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 8px;
+  padding: 0 4px;
+}
+
+.hint {
+  font-size: 0.75rem;
+  color: var(--ifm-color-emphasis-600, #666);
+}
+
+.charCount {
+  font-size: 0.75rem;
+  color: var(--ifm-color-emphasis-700, #555);
+  font-weight: 500;
+}
+
+.charCount.exceeded {
+  color: var(--ifm-color-danger, #d32f2f);
+  font-weight: 600;
+}
+
+/* RTL support */
+[dir='rtl'] .inputWrapper {
+  flex-direction: row-reverse;
+}
+
+[dir='rtl'] .footer {
+  flex-direction: row-reverse;
+}
+
+/* Mobile adjustments */
+@media (max-width: 768px) {
+  .messageInput {
+    padding: 12px;
+  }
+
+  .textarea {
+    font-size: 16px; /* Prevent zoom on iOS */
+  }
+
+  .hint {
+    font-size: 0.7rem;
+  }
+}
+
+/* Dark mode support */
+[data-theme='dark'] .messageInput {
+  border-top-color: var(--ifm-color-emphasis-300, #444);
+  background-color: var(--ifm-background-color, #1c1e21);
+}
+
+[data-theme='dark'] .inputWrapper {
+  border-color: var(--ifm-color-emphasis-400, #555);
+  background-color: var(--ifm-background-surface-color, #2a2a2a);
+}
+
+[data-theme='dark'] .inputWrapper.focused {
+  border-color: var(--ifm-color-primary-light, #4d9fff);
+}
+
+[data-theme='dark'] .textarea {
+  color: var(--ifm-font-color-base, #e3e3e3);
+}
+
+[data-theme='dark'] .sendButton {
+  background-color: var(--ifm-color-emphasis-400, #555);
+  color: var(--ifm-color-emphasis-700, #999);
+}
+
+[data-theme='dark'] .sendButton.active {
+  background-color: var(--ifm-color-primary, #0066cc);
+  color: #ffffff;
+}
+
+/* Reduced motion support */
+@media (prefers-reduced-motion: reduce) {
+  .inputWrapper,
+  .sendButton {
+    transition: none;
+  }
+
+  .sendButton.active:hover {
+    transform: none;
+  }
+}
+
+/* High contrast mode */
+@media (prefers-contrast: high) {
+  .inputWrapper {
+    border-width: 3px;
+  }
+
+  .sendButton {
+    border: 2px solid currentColor;
+  }
+}

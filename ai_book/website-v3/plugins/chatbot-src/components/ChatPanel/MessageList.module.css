@@ -1,0 +1,183 @@
+.messageList {
+  flex: 1;
+  overflow-y: auto;
+  overflow-x: hidden;
+  padding: 16px;
+  scroll-behavior: smooth;
+  -webkit-overflow-scrolling: touch;
+}
+
+.messageWrapper {
+  margin-bottom: 4px;
+}
+
+.messageWrapper:last-child {
+  margin-bottom: 0;
+}
+
+.emptyState {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 100%;
+  padding: 32px;
+  text-align: center;
+}
+
+.emptyIcon {
+  font-size: 48px;
+  margin-bottom: 16px;
+  opacity: 0.5;
+}
+
+.welcomeTitle {
+  margin: 0 0 12px 0;
+  color: var(--ifm-color-emphasis-900, #1a1a1a);
+  font-size: 1.5rem;
+  font-weight: 600;
+}
+
+.welcomeText {
+  margin: 0 0 24px 0;
+  color: var(--ifm-color-emphasis-700, #555);
+  font-size: 1rem;
+  line-height: 1.5;
+  max-width: 400px;
+}
+
+.exampleQuestions {
+  background: var(--ifm-color-emphasis-100, #f5f5f5);
+  border-radius: 12px;
+  padding: 20px;
+  max-width: 400px;
+  width: 100%;
+}
+
+.exampleTitle {
+  margin: 0 0 12px 0;
+  color: var(--ifm-color-emphasis-800, #333);
+  font-size: 0.9rem;
+  font-weight: 600;
+  text-align: left;
+}
+
+.exampleList {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  text-align: left;
+}
+
+.exampleList li {
+  padding: 10px 12px;
+  margin-bottom: 8px;
+  background: white;
+  border-radius: 8px;
+  color: var(--ifm-color-emphasis-700, #555);
+  font-size: 0.9rem;
+  cursor: pointer;
+  transition: all 0.2s;
+  border: 1px solid var(--ifm-color-emphasis-200, #e0e0e0);
+}
+
+.exampleList li:last-child {
+  margin-bottom: 0;
+}
+
+.exampleList li:hover {
+  background: var(--ifm-color-primary-lightest, #e8f4ff);
+  border-color: var(--ifm-color-primary, #0066cc);
+  transform: translateX(4px);
+}
+
+.emptyText {
+  margin: 0;
+  color: var(--ifm-color-emphasis-600, #666);
+  font-size: 0.95rem;
+  line-height: 1.5;
+}
+
+/* Custom scrollbar styling */
+.messageList::-webkit-scrollbar {
+  width: 6px;
+}
+
+.messageList::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.messageList::-webkit-scrollbar-thumb {
+  background-color: var(--ifm-color-emphasis-300, #d0d0d0);
+  border-radius: 3px;
+}
+
+.messageList::-webkit-scrollbar-thumb:hover {
+  background-color: var(--ifm-color-emphasis-400, #b0b0b0);
+}
+
+/* Firefox scrollbar */
+.messageList {
+  scrollbar-width: thin;
+  scrollbar-color: var(--ifm-color-emphasis-300, #d0d0d0) transparent;
+}
+
+/* RTL support */
+[dir='rtl'] .messageList {
+  direction: rtl;
+}
+
+/* Mobile adjustments */
+@media (max-width: 768px) {
+  .messageList {
+    padding: 12px;
+  }
+
+  .emptyState {
+    padding: 24px;
+  }
+
+  .emptyIcon {
+    font-size: 40px;
+  }
+
+  .emptyText {
+    font-size: 0.9rem;
+  }
+}
+
+/* Dark mode support */
+[data-theme='dark'] .emptyText {
+  color: var(--ifm-color-emphasis-600, #999);
+}
+
+[data-theme='dark'] .messageList::-webkit-scrollbar-thumb {
+  background-color: var(--ifm-color-emphasis-400, #555);
+}
+
+[data-theme='dark'] .messageList::-webkit-scrollbar-thumb:hover {
+  background-color: var(--ifm-color-emphasis-500, #666);
+}
+
+[data-theme='dark'] .messageList {
+  scrollbar-color: var(--ifm-color-emphasis-400, #555) transparent;
+}
+
+/* Reduced motion support */
+@media (prefers-reduced-motion: reduce) {
+  .messageList {
+    scroll-behavior: auto;
+  }
+}
+
+/* Print styles */
+@media print {
+  .messageList {
+    overflow: visible;
+    height: auto;
+  }
+
+  .messageList::-webkit-scrollbar {
+    display: none;
+  }
+}
