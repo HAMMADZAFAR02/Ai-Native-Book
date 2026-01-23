@@ -1,0 +1,9 @@
+{
+  "label": "Chapter 5: Vision-Language-Action Models",
+  "position": 5,
+  "link": {
+    "type": "generated-index",
+    "description": "Learn how to integrate Large Language Models with robotic systems for natural language control. This chapter covers voice commands with OpenAI Whisper, cognitive planning with LLMs, computer vision integration, and a comprehensive capstone project."
+  },
+  "collapsed": false
+}

@@ -1,0 +1,9 @@
+{
+  "label": "Chapter 6: Humanoid Robot Development",
+  "position": 6,
+  "link": {
+    "type": "generated-index",
+    "description": "Learn the mathematical foundations and practical implementation of humanoid robotics. This chapter covers forward/inverse kinematics, dynamics, bipedal locomotion, manipulation with humanoid hands, and natural human-robot interaction, culminating in a gesture-commanded delivery capstone project."
+  },
+  "collapsed": false
+}

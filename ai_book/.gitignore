@@ -1,0 +1,36 @@
+.DS_Store
+Thumbs.db
+
+node_modules
+
+lib/core/metadata.js
+lib/core/MetadataBlog.js
+
+website/translated_docs
+website/build/
+website/yarn.lock
+website/node_modules
+website/i18n/*
+
+# Docusaurus
+docusaurus-book/.docusaurus/
+docusaurus-book/build/
+docusaurus-book/node_modules/
+docusaurus-book/.cache/
+
+# Environment and logs
+.env*
+*.log
+
+# Build outputs
+dist/
+build/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.tmp
+
+# Temporary files
+tmpclaude-*

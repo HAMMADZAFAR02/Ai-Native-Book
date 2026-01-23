@@ -1,0 +1,119 @@
+.citationWrapper {
+  position: relative;
+  display: inline;
+}
+
+.citationLink {
+  display: inline;
+  font-size: 0.75em;
+  vertical-align: super;
+  color: var(--ifm-color-primary, #0066cc);
+  text-decoration: none;
+  cursor: pointer;
+  padding: 0 2px;
+  border-radius: 2px;
+  transition: all 0.2s ease;
+  font-weight: 600;
+}
+
+.citationLink:hover {
+  background-color: var(--ifm-color-primary-lightest, #e6f2ff);
+  text-decoration: underline;
+}
+
+.citationLink:focus {
+  outline: 2px solid var(--ifm-color-primary, #0066cc);
+  outline-offset: 2px;
+}
+
+.citationLink.internal {
+  color: var(--ifm-color-primary, #0066cc);
+}
+
+.citationLink.external {
+  color: var(--ifm-color-success, #00a400);
+}
+
+.invalidCitation {
+  display: inline;
+  font-size: 0.75em;
+  vertical-align: super;
+  color: var(--ifm-color-danger, #d32f2f);
+  cursor: not-allowed;
+}
+
+.tooltip {
+  position: absolute;
+  bottom: 100%;
+  left: 50%;
+  transform: translateX(-50%);
+  margin-bottom: 8px;
+  padding: 8px 12px;
+  background-color: var(--ifm-background-surface-color, #1c1e21);
+  color: var(--ifm-font-color-base-inverse, #ffffff);
+  font-size: 0.875rem;
+  line-height: 1.4;
+  border-radius: 4px;
+  white-space: nowrap;
+  max-width: 300px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+  z-index: 1000;
+  pointer-events: none;
+}
+
+.tooltip::after {
+  content: '';
+  position: absolute;
+  top: 100%;
+  left: 50%;
+  transform: translateX(-50%);
+  border: 6px solid transparent;
+  border-top-color: var(--ifm-background-surface-color, #1c1e21);
+}
+
+.externalIcon {
+  margin-left: 4px;
+  font-size: 0.9em;
+}
+
+/* Mobile adjustments */
+@media (max-width: 768px) {
+  .tooltip {
+    max-width: 200px;
+    font-size: 0.8rem;
+  }
+}
+
+/* Dark mode support */
+[data-theme='dark'] .citationLink {
+  color: var(--ifm-color-primary-light, #4d9fff);
+}
+
+[data-theme='dark'] .citationLink:hover {
+  background-color: var(--ifm-color-primary-darkest, #1a3a5c);
+}
+
+[data-theme='dark'] .citationLink.external {
+  color: var(--ifm-color-success-light, #00d400);
+}
+
+/* Reduced motion support */
+@media (prefers-reduced-motion: reduce) {
+  .citationLink {
+    transition: none;
+  }
+}
+
+/* High contrast mode */
+@media (prefers-contrast: high) {
+  .citationLink {
+    text-decoration: underline;
+    font-weight: 700;
+  }
+
+  .citationLink:focus {
+    outline-width: 3px;
+  }
+}

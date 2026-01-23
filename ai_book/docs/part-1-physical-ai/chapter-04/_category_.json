@@ -1,0 +1,9 @@
+{
+  "label": "Chapter 4: NVIDIA Isaac Platform",
+  "position": 4,
+  "link": {
+    "type": "generated-index",
+    "description": "Learn about NVIDIA Isaac platform for AI-powered robotics, including Isaac Sim for GPU-accelerated simulation, Isaac Lab for reinforcement learning, and sim-to-real transfer techniques."
+  },
+  "collapsed": false
+}
