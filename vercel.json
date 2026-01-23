@@ -1,36 +1,10 @@
 {
-  "version": 2,
   "buildCommand": "cd ai_book/website-v3 && npm install && npm run build",
   "outputDirectory": "ai_book/website-v3/build",
-  "framework": null,
-  "functions": {
-    "api/*.py": {
-      "runtime": "python3.9"
-    }
-  },
-  "routes": [
+  "rewrites": [
     {
-      "src": "/api/health",
-      "dest": "/api/index.py"
-    },
-    {
-      "src": "/api/chat/message",
-      "dest": "/api/index.py"
-    },
-    {
-      "src": "/api/chat/sessions/(.*)",
-      "dest": "/api/index.py"
-    },
-    {
-      "src": "/api/(.*)",
-      "dest": "/api/index.py"
-    },
-    {
-      "handle": "filesystem"
-    },
-    {
-      "src": "/(.*)",
-      "dest": "/index.html"
+      "source": "/api/:path*",
+      "destination": "/api/index.py"
     }
   ]
 }
