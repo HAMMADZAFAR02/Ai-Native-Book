@@ -63,3 +63,8 @@ logs/
 .coverage
 htmlcov/
 .pytest_cache/
+
+# Vercel
+.vercel
+.vercel/
+
