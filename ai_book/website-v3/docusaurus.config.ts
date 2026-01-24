@@ -74,7 +74,7 @@ const config: Config = {
     [
       path.resolve(__dirname, './plugins/chatbot-plugin'),
       {
-        apiBaseUrl: process.env.CHATBOT_API_URL || '/api',
+        apiBaseUrl: process.env.CHATBOT_API_URL || 'http://localhost:8000',
         enableUrdu: true,
         enableSafetyWarnings: true,
         customStyles: {
