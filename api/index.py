@@ -1,9 +1,9 @@
 """
-Vercel serverless function for FastAPI backend.
+Vercel serverless function entrypoint for FastAPI backend.
+Vercel natively supports FastAPI - just export the 'app' variable.
 """
-from mangum import Mangum
 from app import app
 
-# Create Mangum handler for Vercel
-handler = Mangum(app, lifespan="off")
+# Vercel will automatically detect and serve the FastAPI app
+# No Mangum wrapper needed - Vercel has native ASGI support
 
