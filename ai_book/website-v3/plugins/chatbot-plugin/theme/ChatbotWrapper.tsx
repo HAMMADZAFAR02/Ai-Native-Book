@@ -7,13 +7,13 @@
 
 import React, { useEffect, useState } from 'react';
 import { usePluginData } from '@docusaurus/useGlobalData';
-import type { ChatbotPluginConfig } from '@chatbot/types';
+import type { ChatbotPluginConfig } from '../../chatbot-src/types';
 
 /**
  * Lazy-loaded Chatbot component (only loads in browser)
  */
 const Chatbot = React.lazy(() =>
-  import('@chatbot/components/Chatbot').catch(() => ({
+  import('../../chatbot-src/components/Chatbot').catch(() => ({
     default: () => <div>Chatbot failed to load</div>,
   }))
 );

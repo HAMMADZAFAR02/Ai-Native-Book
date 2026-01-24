@@ -88,17 +88,6 @@ const config: Config = {
     ],
   ],
 
-  // Configure webpack to resolve @chatbot path alias
-  configureWebpack: (config, isServer, utils) => {
-    return {
-      resolve: {
-        alias: {
-          '@chatbot': path.resolve(__dirname, 'plugins/chatbot-src'),
-        },
-      },
-    };
-  },
-
   themeConfig: {
     // Replace with your project's social card
     image: 'img/docusaurus-social-card.jpg',
