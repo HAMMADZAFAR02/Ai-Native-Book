@@ -77,7 +77,7 @@ const config: Config = {
         // Use environment variable for API URL, with production-safe fallback
         // In production, CHATBOT_API_URL MUST be set in Vercel environment variables
         apiBaseUrl: process.env.CHATBOT_API_URL || (process.env.NODE_ENV === 'production'
-          ? 'https://ai-native-book-3638.vercel.app'
+          ? 'https://ai-native-book-lgkc.vercel.app'
           : 'http://localhost:8000'),
         enableUrdu: true,
         enableSafetyWarnings: true,
