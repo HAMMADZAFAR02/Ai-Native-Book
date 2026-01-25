@@ -74,11 +74,9 @@ const config: Config = {
     [
       path.resolve(__dirname, './plugins/chatbot-plugin'),
       {
-        // Use environment variable for API URL, with production-safe fallback
-        // In production, CHATBOT_API_URL MUST be set in Vercel environment variables
-        apiBaseUrl: process.env.CHATBOT_API_URL || (process.env.NODE_ENV === 'production'
-          ? 'https://ai-native-book-lgkc.vercel.app'
-          : 'http://localhost:8000'),
+        // IMPORTANT: Set CHATBOT_API_URL environment variable in Vercel
+        // This should point to your backend deployment URL
+        apiBaseUrl: process.env.CHATBOT_API_URL || 'http://localhost:8000',
         enableUrdu: true,
         enableSafetyWarnings: true,
         customStyles: {
