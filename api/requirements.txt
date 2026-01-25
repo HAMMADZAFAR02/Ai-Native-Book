@@ -2,6 +2,6 @@
 fastapi==0.109.0
 pydantic==2.5.0
 python-dotenv==1.0.0
-qdrant-client==1.7.0
+qdrant-client==1.11.3
 google-generativeai==0.3.2
 openai==1.54.0
