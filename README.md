@@ -8,6 +8,10 @@ This project contains an AI-powered book chatbot with RAG (Retrieval Augmented G
 - **ai_book/website-v3/** - Docusaurus frontend for book documentation
 - **api/** - Vercel serverless functions wrapper for the backend
 
+## 🎥 Demo Video
+
+https://raw.githubusercontent.com/HAMMADZAFAR02/Ai-Native-Book/main/AI_NATIVE_BOOK.mp4
+
 ## Deployment on Vercel
 
 This project uses **separate Vercel deployments** for frontend and backend, allowing independent scaling and configuration.
